@@ -1,6 +1,6 @@
 ---
 name: trabalho-autonomo
-description: Use em toda tarefa que o usuário (o chefe) passar fora do modo supervisionado - um pedido, uma etapa de pipeline, um problema, uma ideia para automatizar - e quando ele pedir para continuar, retomar ou "resolver sozinho até dar certo". Transforma a ordem em trabalho feito do jeito de um bom funcionário - define o que é "pronto", pesquisa no contexto antes de perguntar, decide e registra as decisões técnicas, tenta e ajusta até o resultado estar verificado, só escala o que é do chefe e fecha com um relatório curto e a retrospectiva. Não use quando o CLAUDE.md do projeto pedir o modo supervisionado (funcionario - supervisionado) ou instalar o bloco do agent-skills-pipeline; aí vale a skill run-pipeline.
+description: Use em toda tarefa que o usuário (o chefe) passar fora do modo supervisionado - um pedido, uma etapa de pipeline, um problema, uma ideia para automatizar - e quando ele pedir para continuar, retomar ou "resolver sozinho até dar certo". Transforma a ordem em trabalho feito do jeito de um bom funcionário - define o que é "pronto", pesquisa no contexto antes de perguntar, decide e registra as decisões técnicas, tenta e ajusta até o resultado estar verificado, só escala o que é do chefe e fecha com um relatório curto e a retrospectiva. Não use quando o CLAUDE.md do projeto pedir o modo supervisionado (funcionario - supervisionado) ou instalar o bloco do 4-hour-day (agent-skills-pipeline); aí vale a skill run-pipeline.
 ---
 
 # Trabalho autônomo
@@ -11,7 +11,7 @@ tarefa do começo ao fim. As regras de fundo estão no contrato (`~/.claude/CLAU
 ## Antes de começar
 
 - **Modo.** Se o `CLAUDE.md` do projeto tem `funcionario: supervisionado` ou o bloco do
-  `agent-skills-pipeline`, pare aqui e use a `run-pipeline`.
+  `4-hour-day` (agent-skills-pipeline), pare aqui e use a `run-pipeline`.
 - **Retomada.** Se a tarefa já começou (outra sessão, outro dia), leia o estado antes: a memória da pasta, o
   formulário ou log do trabalho, `git status`/`git log`, as decisões registradas. Diga em uma linha onde está e
   siga dali.

@@ -1,5 +1,5 @@
 node_modules/
 
-# Skills instaladas pelo `npm run adopt -- .` (cópias de skills/)
-.claude/skills/
-.agents/skills/
+# Skills instaladas pelo `npm run adopt -- .` do 4-hour-day (cópias de 4-hour-day/skills/)
+4-hour-day/.claude/skills/
+4-hour-day/.agents/skills/

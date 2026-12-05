@@ -11,7 +11,7 @@ Esta pasta é a estrutura que faz isso funcionar em **todas as sessões**, em qu
 - **Confiar no output da IA** (curva de confiança de Lauren Tan): o agente verifica o próprio trabalho, o que
   importa vira regra dura, e cada vez que eu preciso fazer algo à mão isso vira uma regra nova. Foi assim que o
   `position-size` passou a ser feito 100% pela IA, sem eu conhecer o código.
-- **O pipeline de trabalho** (a raiz deste repositório): o mesmo método, mas supervisionado, porque no trabalho
+- **O pipeline de trabalho** ([`../4-hour-day/`](../4-hour-day/README.md), a outra pasta deste repositório): o mesmo método, mas supervisionado, porque no trabalho
   eu preciso aprovar cada passo. Cortou o meu dia de 8 para 4 horas.
 - **A pipeline do curso** rodando sozinha na VPS: o Claude pergunta "como prossigo?" quando tem todo o material
   para decidir. A resposta certa é ele decidir e continuar até dar certo.
@@ -55,25 +55,25 @@ Esta pasta é a estrutura que faz isso funcionar em **todas as sessões**, em qu
 
 - **Autônomo** (padrão, projetos pessoais): o Claude decide e continua até dar certo.
 - **Supervisionado** (trabalho): no `CLAUDE.md` do projeto, a linha `funcionario: supervisionado`, ou o bloco do
-  `agent-skills-pipeline`, faz valer a `run-pipeline`: ele para antes de implementar e na entrega, e nunca faz
+  [`4-hour-day`](../4-hour-day/README.md), faz valer a `run-pipeline`: ele para antes de implementar e na entrega, e nunca faz
   commit nem PR.
 
 ## Instalar e atualizar
 
-Na pasta deste repositório:
+Requisitos: Node **22.18+**. Nesta pasta (`funcionario/`):
 
 ```bash
-npm run adopt:funcionario
+npm run adopt
 ```
 
 Copia as três skills para `~/.claude/skills/` e grava o `contrato.md` num bloco marcado do
 `~/.claude/CLAUDE.md`. O resto do arquivo não muda; rodar de novo troca só o bloco. Uma skill que já existe
 com outro conteúdo só é trocada com `--force`. Para ver o que seria feito sem gravar: `--dry-run`.
 
-Em outra máquina (notebook, nova VPS): `git clone`, `npm install`, `npm run adopt:funcionario`.
+Em outra máquina (notebook, nova VPS): `git clone`, `cd funcionario`, `npm install`, `npm run adopt`.
 
 ## Como a estrutura evolui
 
 1. O Claude trabalha e, ao fim de cada execução, a `retrospectiva` propõe melhorias.
 2. Eu aprovo por número. O que muda o jeito de trabalhar vem para esta pasta; o resto vai para o projeto.
-3. Toda mudança aqui entra em [`evolucao.md`](evolucao.md), roda `npm run check` e `npm run adopt:funcionario`.
+3. Toda mudança aqui entra em [`evolucao.md`](evolucao.md), roda `npm run check` e `npm run adopt`.

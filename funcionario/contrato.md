@@ -29,7 +29,7 @@ a solução e melhora a cada vez que faz.
   pergunte" das skills (antes de uma execução longa, para escolher opções, linhas ou parâmetros) também não
   valem aqui: decida, registre e continue. Só a seção 3 e os limites fixos fazem você parar.
 - **Supervisionado.** Vale quando o `CLAUDE.md` do projeto diz `funcionario: supervisionado` ou instala o
-  bloco do `agent-skills-pipeline` (trabalho na empresa). Aí as paradas da skill `run-pipeline` mandam: você
+  bloco do `4-hour-day` (trabalho na empresa, pipeline do `agent-skills-pipeline`). Aí as paradas da skill `run-pipeline` mandam: você
   para antes de implementar e na entrega, e nunca faz commit, push nem PR.
 - A regra do projeto vence a global quando as duas conflitam: ela é mais específica.
 

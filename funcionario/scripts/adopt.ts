@@ -1,8 +1,8 @@
-// npm run adopt:funcionario [-- --force] [--dry-run]
+// npm run adopt [-- --force] [--dry-run]   (na pasta funcionario/)
 //
-// Instala a estrutura do Claude funcionário (funcionario/) na pasta do usuário, para valer em
-// todas as sessões: as skills de funcionario/skills/ vão para ~/.claude/skills/, e o
-// funcionario/contrato.md vai para um bloco marcado do ~/.claude/CLAUDE.md. O resto do arquivo
+// Instala a estrutura do Claude funcionário (esta pasta) na pasta do usuário, para valer em
+// todas as sessões: as skills de skills/ vão para ~/.claude/skills/, e o
+// contrato.md vai para um bloco marcado do ~/.claude/CLAUDE.md. O resto do arquivo
 // não muda; rodar de novo troca só o bloco.
 //
 // Uma skill com o mesmo nome e outro conteúdo só é trocada com --force.
@@ -13,10 +13,9 @@ import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { FUNCIONARIO_MARKERS, snapshot, withBlock } from './lib/adopt.ts';
+import { snapshot, withBlock } from './lib.ts';
 
-const REPO_ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
-const SOURCE = join(REPO_ROOT, 'funcionario');
+const SOURCE = resolve(fileURLToPath(new URL('..', import.meta.url)));
 
 const { values } = parseArgs({ options: { force: { type: 'boolean' }, 'dry-run': { type: 'boolean' } } });
 
@@ -46,6 +45,6 @@ for (const name of skills) {
 }
 mkdirSync(dirname(claudeMd), { recursive: true });
 const existing = existsSync(claudeMd) ? readFileSync(claudeMd, 'utf8') : undefined;
-writeFileSync(claudeMd, withBlock(existing, readFileSync(join(SOURCE, 'contrato.md'), 'utf8'), FUNCIONARIO_MARKERS));
+writeFileSync(claudeMd, withBlock(existing, readFileSync(join(SOURCE, 'contrato.md'), 'utf8')));
 
 console.log(`\nContrato e ${skills.length} skills instalados. Vale a partir da próxima sessão.\n`);

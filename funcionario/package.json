@@ -1,7 +1,7 @@
 {
-  "name": "agent-skills-pipeline",
+  "name": "funcionario",
   "version": "0.1.0",
-  "description": "As skills do meu trabalho com agentes de código: da tarefa até os casos de teste, com o desenvolvedor supervisionando.",
+  "description": "O Claude como meu funcionário: contrato global e skills para trabalhar com autonomia e melhorar a cada execução.",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -10,7 +10,6 @@
   },
   "scripts": {
     "adopt": "node scripts/adopt.ts",
-    "adopt:funcionario": "node scripts/adopt-funcionario.ts",
     "typecheck": "tsc",
     "test": "node --test \"test/**/*.test.ts\"",
     "check": "npm run typecheck && npm test"

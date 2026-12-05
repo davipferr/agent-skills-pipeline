@@ -28,7 +28,7 @@ Pergunte, nesta ordem:
 1. **É sobre como o chefe quer que eu trabalhe, em qualquer lugar?** (autonomia, quando perguntar, formato de
    relatório, melhoria contínua, limites) → **contrato do funcionário**. Proponha a mudança no
    `funcionario/contrato.md` (ou numa skill do funcionário), espere a aprovação, aplique, registre em
-   `funcionario/evolucao.md`, rode `npm run adopt:funcionario` e, se o chefe pedir, faça o commit.
+   `funcionario/evolucao.md`, rode `npm run check` e `npm run adopt` na pasta `funcionario/` e, se o chefe pedir, faça o commit.
 2. **É um procedimento que se repete, com passos?** → **skill** (nova ou existente). Skill de livro segue a
    `hybrid-book-skill`.
 3. **É sobre um projeto, e outros agentes ou colaboradores também precisam saber?** → **CLAUDE.md do
