@@ -10,6 +10,7 @@
   },
   "scripts": {
     "adopt": "node scripts/adopt.ts",
+    "adopt:funcionario": "node scripts/adopt-funcionario.ts",
     "typecheck": "tsc",
     "test": "node --test \"test/**/*.test.ts\"",
     "check": "npm run typecheck && npm test"

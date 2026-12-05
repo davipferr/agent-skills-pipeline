@@ -33,17 +33,25 @@ export function instructionPaths(isGlobal: boolean): string[] {
 export const BLOCK_START = '<!-- agent-skills-pipeline: início -->';
 export const BLOCK_END = '<!-- agent-skills-pipeline: fim -->';
 
+/** O bloco do contrato do funcionário (funcionario/contrato.md) no CLAUDE.md global. */
+export const FUNCIONARIO_MARKERS: [string, string] = ['<!-- funcionario: início -->', '<!-- funcionario: fim -->'];
+
 /**
- * O arquivo com as instruções do pipeline num bloco marcado. O resto do arquivo não muda:
- * rodar de novo troca só o bloco, e um arquivo sem o bloco o recebe no fim.
+ * O arquivo com as instruções do pipeline (ou outro conteúdo, com outros marcadores) num bloco
+ * marcado. O resto do arquivo não muda: rodar de novo troca só o bloco, e um arquivo sem o
+ * bloco o recebe no fim.
  */
-export function withBlock(existing: string | undefined, content: string): string {
-  const block = `${BLOCK_START}\n${content.trim()}\n${BLOCK_END}\n`;
+export function withBlock(
+  existing: string | undefined,
+  content: string,
+  [blockStart, blockEnd]: [string, string] = [BLOCK_START, BLOCK_END],
+): string {
+  const block = `${blockStart}\n${content.trim()}\n${blockEnd}\n`;
   if (!existing?.trim()) return block;
-  const start = existing.indexOf(BLOCK_START);
-  const end = existing.indexOf(BLOCK_END);
+  const start = existing.indexOf(blockStart);
+  const end = existing.indexOf(blockEnd);
   if (start !== -1 && end > start) {
-    return existing.slice(0, start) + block + existing.slice(end + BLOCK_END.length).replace(/^\r?\n/, '');
+    return existing.slice(0, start) + block + existing.slice(end + blockEnd.length).replace(/^\r?\n/, '');
   }
   return existing.replace(/\s*$/, '\n\n') + block;
 }

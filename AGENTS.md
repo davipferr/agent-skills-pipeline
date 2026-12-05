@@ -5,6 +5,7 @@ Este repositório guarda o jeito de trabalhar de um desenvolvedor com um agente 
 - `skills/`: as skills. `run-pipeline` conduz a tarefa, `problem-solver` é o método, `investigate` diagnostica falhas, `impact-analysis`, `edge-cases`, `performance`, `security` e `data-change` conferem a tarefa quando ela pede, `review-diff` revisa o diff como alguém de fora, `resolve-conflicts` resolve conflitos de merge sem sobrescrever ninguém (só quando o usuário pede), e `eval-skill` avalia as outras.
 - `scripts/adopt.ts`: instala as skills, e as regras de `instrucoes.md` no `CLAUDE.md` e no `AGENTS.md`, na pasta global do usuário ou num projeto.
 - `evals/`: casos da `eval-skill`.
+- `funcionario/`: a estrutura do Claude funcionário (contrato global + skills), nos projetos pessoais, onde o agente trabalha com autonomia. `npm run adopt:funcionario` a instala no `~/.claude/`. Ao mudá-la, registre em `funcionario/evolucao.md`.
 - `runs/`: execuções antigas, só como histórico.
 
 ## Quando o usuário passar uma tarefa

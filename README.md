@@ -39,6 +39,10 @@ tarefa → entender → analisar o código e o impacto → propor
 
 O `run-pipeline` só usa `impact-analysis`, `edge-cases`, `performance`, `security` e `data-change` quando a tarefa pede. Elas olham o código da tarefa, não o projeto inteiro: problemas em outros lugares são avisados, não corrigidos.
 
+## Claude funcionário
+
+A pasta [`funcionario/`](funcionario/README.md) guarda o outro lado do mesmo método: nos projetos pessoais, o Claude é o meu funcionário e trabalha com autonomia, até dar certo, melhorando a cada execução. Ela tem um contrato global e quatro skills, e se instala com `npm run adopt:funcionario`. No trabalho, este pipeline supervisionado continua mandando.
+
 ## Instalar
 
 Requisitos: Node **22.18+**. Na pasta deste repositório:
