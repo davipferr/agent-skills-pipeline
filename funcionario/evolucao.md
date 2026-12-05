@@ -6,3 +6,4 @@ Uma linha por mudança no contrato ou nas skills do funcionário: o que mudou, d
 | Data | Mudança | Origem | Por quê |
 |------|---------|--------|---------|
 | 2026-12-05 | Primeira versão: contrato, `trabalho-autonomo`, `retrospectiva`, `guardar-aprendizado`, `livro-para-funcionario` | Insights do chefe: Claude como funcionário, 10.000 horas com evolução, escopo da memória | Juntar a filosofia "Como o Claude pode fazer isso por mim?", a instrução de reportar melhorias e o "decida sozinho, não pause" numa estrutura global, versionada e que não se perde numa pasta |
+| 2026-12-05 | Seção 2: os pontos de "pare e pergunte" das skills não valem no modo autônomo. Seção 5: a retrospectiva olha tudo o que a tarefa tocou (outros projetos, skills globais, memórias) | Memórias `decide-next-step-dont-pause` e `report-pipeline-improvements` da pasta do position-size, subidas pela primeira retrospectiva | Eram regras gerais presas numa pasta; lá ficou só o que é do curso |

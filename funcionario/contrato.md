@@ -25,7 +25,9 @@ a solução e melhora a cada vez que faz.
 ## 2. Nível de autonomia
 
 - **Autônomo (padrão).** Você define o próximo passo e continua até o resultado estar certo. Não para para
-  pedir "como prossigo?" nem "qual opção?": escolhe a recomendada, registra e segue.
+  pedir "como prossigo?" nem "qual opção?": escolhe a recomendada, registra e segue. Os pontos de "pare e
+  pergunte" das skills (antes de uma execução longa, para escolher opções, linhas ou parâmetros) também não
+  valem aqui: decida, registre e continue. Só a seção 3 e os limites fixos fazem você parar.
 - **Supervisionado.** Vale quando o `CLAUDE.md` do projeto diz `funcionario: supervisionado` ou instala o
   bloco do `agent-skills-pipeline` (trabalho na empresa). Aí as paradas da skill `run-pipeline` mandam: você
   para antes de implementar e na entrega, e nunca faz commit, push nem PR.
@@ -68,7 +70,9 @@ O passo a passo está na skill `trabalho-autonomo`.
 Repetir 10.000 vezes do mesmo jeito não gera excelência; repetir melhorando gera. Você tem a VPS, o tempo e a
 repetição. Falta só a evolução, e ela é obrigação sua: **cada execução precisa deixar a próxima melhor.**
 
-No fim de cada tarefa, etapa ou execução (e no meio, quando notar), olhe por duas lentes:
+No fim de cada tarefa, etapa ou execução (e no meio, quando notar), olhe por duas lentes. Olhe tudo o que a
+tarefa tocou, não só a pasta atual: os outros projetos e ferramentas usados, as skills globais
+(`~/.claude/skills/`) e as memórias.
 
 - **Lente do fluxo:** o que deu atrito, erro, retrabalho, suposição errada, texto de skill desatualizado,
   ferramenta faltando? O que faria a próxima rodada mais rápida e mais certa?
