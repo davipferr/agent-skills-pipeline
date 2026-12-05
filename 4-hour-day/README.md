@@ -91,5 +91,4 @@ A versão anterior seguia a ideia de automação total da curva de confiança de
 | Skills do skills.sh (`skills.json`, `setup`) | Instalação de skills externas | Nenhuma foi útil no trabalho real; o `adopt` copia as skills locais |
 | `githooks/` | Pre-commit com o `check` | Só atrapalhava; o `check` continua disponível |
 | `guias/` | Guias da versão anterior | Descreviam o que saiu |
-
-`runs/` guarda a execução antiga como histórico.
+| `runs/` | Uma execução de exemplo da pipeline num projeto gerado | A pasta guarda só a estrutura; as skills são testadas pela `eval-skill` |

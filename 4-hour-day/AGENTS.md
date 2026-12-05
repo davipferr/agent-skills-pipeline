@@ -7,7 +7,6 @@ O repositório tem outra pipeline, `../funcionario/`, para os projetos pessoais.
 - `skills/`: as skills. `run-pipeline` conduz a tarefa, `problem-solver` é o método, `investigate` diagnostica falhas, `impact-analysis`, `edge-cases`, `performance`, `security` e `data-change` conferem a tarefa quando ela pede, `review-diff` revisa o diff como alguém de fora, `resolve-conflicts` resolve conflitos de merge sem sobrescrever ninguém (só quando o usuário pede), e `eval-skill` avalia as outras.
 - `scripts/adopt.ts`: instala as skills, e as regras de `instrucoes.md` no `CLAUDE.md` e no `AGENTS.md`, na pasta global do usuário ou num projeto.
 - `evals/`: casos da `eval-skill`.
-- `runs/`: execuções antigas, só como histórico.
 
 ## Quando o usuário passar uma tarefa
 
@@ -16,6 +15,7 @@ Use a skill **`run-pipeline`**.
 ## Regras
 
 - **O agente nunca faz commit, push nem PR.** O dono faz isso, aqui e nos projetos onde as skills rodam.
+- **Esta pasta guarda só a estrutura da pipeline.** Nada de projeto de exemplo nem execução guardada: as skills são testadas pela `eval-skill`, com os casos de `evals/`.
 - **Uma tarefa não gera arquivos além do código dela.** Nada de artefatos, relatórios ou mapas no projeto: as empresas não recebem nada disso.
 - **Sem dados de empresas neste repositório.** Ele é público e a estrutura é a mesma para todas.
 - **Prova é comando + saída.** Não diga que algo funciona sem ter rodado.
