@@ -27,7 +27,7 @@ describe('funcionario: contrato e skills', () => {
 
   it('o contrato cita cada skill do funcionário, e cada skill citada existe', () => {
     for (const skill of skills) assert.ok(contrato.includes('`' + skill + '`'), `${skill}: falta no contrato`);
-    const table = contrato.split('## 10.')[1] ?? '';
+    const table = contrato.split('## 9. As skills')[1] ?? '';
     for (const [, name] of table.matchAll(/^\| `([a-z-]+)` \|/gm)) assert.ok(skills.includes(name as string), `${name}: skill citada não existe`);
   });
 

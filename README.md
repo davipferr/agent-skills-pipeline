@@ -41,7 +41,7 @@ O `run-pipeline` só usa `impact-analysis`, `edge-cases`, `performance`, `securi
 
 ## Claude funcionário
 
-A pasta [`funcionario/`](funcionario/README.md) guarda o outro lado do mesmo método: nos projetos pessoais, o Claude é o meu funcionário e trabalha com autonomia, até dar certo, melhorando a cada execução. Ela tem um contrato global e quatro skills, e se instala com `npm run adopt:funcionario`. No trabalho, este pipeline supervisionado continua mandando.
+A pasta [`funcionario/`](funcionario/README.md) guarda o outro lado do mesmo método: nos projetos pessoais, o Claude é o meu funcionário e trabalha com autonomia, até dar certo, melhorando a cada execução. Ela tem um contrato global e três skills, e se instala com `npm run adopt:funcionario`. No trabalho, este pipeline supervisionado continua mandando.
 
 ## Instalar
 

@@ -27,15 +27,15 @@ Esta pasta é a estrutura que faz isso funcionar em **todas as sessões**, em qu
                  ~/.claude/CLAUDE.md  (todas as sessões)
                  └─ bloco "funcionario"  ◄── contrato.md (este repositório, no git)
                           │
-     ┌────────────────────┼──────────────────────────┬──────────────────────────┐
-     ▼                    ▼                          ▼                          ▼
- trabalho-autonomo    retrospectiva           guardar-aprendizado      livro-para-funcionario
- ordem → "pronto" →   2 lentes: fluxo e       escolhe a camada:        PDF → skill híbrida →
- pesquisa → decide →  autonomia → propostas   memória da pasta,        propostas no contrato
- tenta até dar certo  na regra mais forte     CLAUDE.md do projeto,    e nas skills
+     ┌────────────────────┼──────────────────────────┐
+     ▼                    ▼                          ▼
+ trabalho-autonomo    retrospectiva           guardar-aprendizado
+ ordem → "pronto" →   2 lentes: fluxo e       escolhe a camada:
+ pesquisa → decide →  autonomia → propostas   memória da pasta,
+ tenta até dar certo  na regra mais forte     CLAUDE.md do projeto,
  → verifica → relata  → chefe aprova          contrato global, skill
-     │                    │                          │                          │
-     └──────── cada execução alimenta a próxima ─────┴──── evolucao.md, livros.md
+     │                    │                          │
+     └──────── cada execução alimenta a próxima ─────┴──── evolucao.md
 ```
 
 | Camada | O que é | Arquivo |
@@ -43,7 +43,6 @@ Esta pasta é a estrutura que faz isso funcionar em **todas as sessões**, em qu
 | Contrato | Papéis, autonomia, quando escalar, trabalhar até dar certo, melhoria contínua, memória, relatório, limites | [`contrato.md`](contrato.md) |
 | Skills | Os procedimentos que o contrato chama | [`skills/`](skills/) |
 | Registro | O que mudou na estrutura e por quê | [`evolucao.md`](evolucao.md) |
-| Livros | Os livros aplicados e o que cada um mudou | [`livros.md`](livros.md) |
 | Projetos | O que é de um projeto só (critérios, foco, estado) | memória da pasta e `CLAUDE.md` de cada projeto |
 
 | Skill | Para quê |
@@ -51,7 +50,6 @@ Esta pasta é a estrutura que faz isso funcionar em **todas as sessões**, em qu
 | [`trabalho-autonomo`](skills/trabalho-autonomo/SKILL.md) | O ciclo de uma tarefa, da ordem ao relatório, sem parar para perguntar o que o contexto responde |
 | [`retrospectiva`](skills/retrospectiva/SKILL.md) | Ao fim de cada execução: o que melhorar no fluxo e o que falta para o Claude fazer 100% sozinho |
 | [`guardar-aprendizado`](skills/guardar-aprendizado/SKILL.md) | Grava cada regra na camada certa, para nenhuma regra global ficar presa numa pasta |
-| [`livro-para-funcionario`](skills/livro-para-funcionario/SKILL.md) | Um livro comprado vira skill e vira melhoria no contrato |
 
 ## Dois modos
 
@@ -68,7 +66,7 @@ Na pasta deste repositório:
 npm run adopt:funcionario
 ```
 
-Copia as quatro skills para `~/.claude/skills/` e grava o `contrato.md` num bloco marcado do
+Copia as três skills para `~/.claude/skills/` e grava o `contrato.md` num bloco marcado do
 `~/.claude/CLAUDE.md`. O resto do arquivo não muda; rodar de novo troca só o bloco. Uma skill que já existe
 com outro conteúdo só é trocada com `--force`. Para ver o que seria feito sem gravar: `--dry-run`.
 
@@ -78,5 +76,4 @@ Em outra máquina (notebook, nova VPS): `git clone`, `npm install`, `npm run ado
 
 1. O Claude trabalha e, ao fim de cada execução, a `retrospectiva` propõe melhorias.
 2. Eu aprovo por número. O que muda o jeito de trabalhar vem para esta pasta; o resto vai para o projeto.
-3. Um livro novo passa pela `livro-para-funcionario`.
-4. Toda mudança aqui entra em [`evolucao.md`](evolucao.md), roda `npm run check` e `npm run adopt:funcionario`.
+3. Toda mudança aqui entra em [`evolucao.md`](evolucao.md), roda `npm run check` e `npm run adopt:funcionario`.

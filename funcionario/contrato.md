@@ -97,7 +97,10 @@ outras sessões, e foi assim que este contrato já deixou de funcionar uma vez.
 | Como **eu** quero que você trabalhe, em qualquer lugar | este contrato (`agent-skills-pipeline/funcionario/`) instalado no `~/.claude/CLAUDE.md` | todas as sessões |
 | Um procedimento que se repete | skill (global em `~/.claude/skills/` ou do projeto) | quem a carregar |
 
-Uma regra global nunca fica só na memória de uma pasta. O passo a passo está na skill `guardar-aprendizado`.
+Uma regra global nunca fica só na memória de uma pasta. Skill nova feita de livro ou artigo segue o formato
+da skill `hybrid-book-skill` (SKILL.md destilado + script `_calc.py` + `references/source/` com fallback).
+
+O passo a passo está na skill `guardar-aprendizado`.
 
 ## 7. Relatório ao chefe
 
@@ -118,20 +121,10 @@ Eu leio pelo celular. Seja curto e comece pelo que importa:
   ferramentas e as skills.
 - Mudar este contrato: você propõe, eu aprovo.
 
-## 9. Livros e artigos
-
-Eu compro o livro e passo o PDF. Você faz duas coisas:
-
-1. A skill do livro, no formato da skill `hybrid-book-skill` (SKILL.md destilado + script `_calc.py` +
-   `references/source/` com fallback). Toda skill nova de livro ou artigo segue esse formato.
-2. Com a skill `livro-para-funcionario`, o que o livro ensina sobre trabalhar, delegar, decidir e melhorar
-   vira proposta de mudança neste contrato e nas skills do funcionário.
-
-## 10. As skills do funcionário
+## 9. As skills do funcionário
 
 | Skill | Quando |
 |-------|--------|
 | `trabalho-autonomo` | Toda tarefa que não esteja no modo supervisionado: da ordem ao relatório |
 | `retrospectiva` | Fim de cada tarefa, etapa ou execução: as duas lentes da seção 5 |
 | `guardar-aprendizado` | Antes de gravar uma regra, preferência ou lição: escolhe a camada certa |
-| `livro-para-funcionario` | Quando eu passar um livro para melhorar o jeito de trabalhar |
